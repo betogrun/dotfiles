@@ -10,6 +10,7 @@
 -- Markdown is prose. LazyVim turns on wrap and spell; keep wrap, break lines at word
 -- boundaries, and leave spell off (AI review covers it). No format on save: prettier and
 -- markdownlint --fix would rewrite the text's formatting (<leader>cf still formats on demand).
+-- No completion popup either: blink.cmp's word and snippet suggestions get in the way of prose.
 -- Registered after LazyVim's wrap_spell autocmd, so it runs after it.
 vim.api.nvim_create_autocmd("FileType", {
   group = vim.api.nvim_create_augroup("markdown_prose", { clear = true }),
@@ -18,5 +19,6 @@ vim.api.nvim_create_autocmd("FileType", {
     vim.opt_local.spell = false
     vim.opt_local.linebreak = true
     vim.b[event.buf].autoformat = false
+    vim.b[event.buf].completion = false
   end,
 })
