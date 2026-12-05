@@ -29,6 +29,7 @@ return {
   end,
   opts = {
     terminal = {
+      split_width_percentage = 0.40,
       -- Snacks paints its windows with NormalFloat; use the editor background instead.
       snacks_win_opts = { wo = { winhighlight = "Normal:Normal,NormalNC:Normal" } },
     },
