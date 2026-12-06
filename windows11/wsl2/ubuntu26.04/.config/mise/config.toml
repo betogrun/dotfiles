@@ -1,0 +1,9 @@
+[settings]
+idiomatic_version_file_enable_tools = []
+
+[tools]
+codex = "0.150.1"
+devspace = "6.3.21"
+kubectl = "1.36.2"
+lazygit = "0.66.0"
+node = "20.20.0"
