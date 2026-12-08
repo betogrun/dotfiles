@@ -129,7 +129,5 @@ eval "$(mise activate zsh)"
 # Truecolor inside tmux (tmux has Tc, but does not set COLORTERM)
 export COLORTERM=truecolor
 
-alias claude-personal="CLAUDE_CONFIG_DIR=~/.claude-personal command claude"
-
 # Settings for this machine only (work config, secrets loading), never committed
 [[ ! -f ~/.zshrc.local ]] || source ~/.zshrc.local
